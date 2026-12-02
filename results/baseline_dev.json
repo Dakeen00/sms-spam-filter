@@ -1,0 +1,25 @@
+{
+  "model": "always_ham",
+  "split": "dev",
+  "metrics": {
+    "accuracy": 0.8737113402061856,
+    "spam_precision": 0.0,
+    "spam_recall": 0.0,
+    "spam_f1": 0.0,
+    "ham_precision": 0.8737113402061856,
+    "ham_recall": 1.0,
+    "ham_f1": 0.9325997248968363,
+    "macro_f1": 0.46629986244841815,
+    "confusion_matrix": [
+      [
+        678,
+        0
+      ],
+      [
+        98,
+        0
+      ]
+    ],
+    "n_messages": 776
+  }
+}

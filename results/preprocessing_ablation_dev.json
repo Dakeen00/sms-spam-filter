@@ -1,0 +1,218 @@
+{
+  "split": "dev",
+  "note": "test set not used",
+  "rows": [
+    {
+      "pipeline": "tokenizer only (main models)",
+      "stop_words": false,
+      "stemming": false,
+      "vocab_size": 3019,
+      "dev_oov_rate": 0.1032950448562086,
+      "nb_alpha": 0.1,
+      "nb_dev": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.96875,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9587628865979382,
+        "ham_precision": 0.9926470588235294,
+        "ham_recall": 0.995575221238938,
+        "ham_f1": 0.9941089837997055,
+        "macro_f1": 0.9764359351988219,
+        "confusion_matrix": [
+          [
+            675,
+            3
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      },
+      "nb_recall_at_99_precision": 0.9489795918367347,
+      "softmax_best_epoch": 21,
+      "softmax_dev": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.96875,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9587628865979382,
+        "ham_precision": 0.9926470588235294,
+        "ham_recall": 0.995575221238938,
+        "ham_f1": 0.9941089837997055,
+        "macro_f1": 0.9764359351988219,
+        "confusion_matrix": [
+          [
+            675,
+            3
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      },
+      "softmax_recall_at_99_precision": 0.7551020408163265
+    },
+    {
+      "pipeline": "+ stop words",
+      "stop_words": true,
+      "stemming": false,
+      "vocab_size": 2926,
+      "dev_oov_rate": 0.16106241004841032,
+      "nb_alpha": 0.5,
+      "nb_dev": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9306930693069307,
+        "spam_recall": 0.9591836734693877,
+        "spam_f1": 0.9447236180904524,
+        "ham_precision": 0.9940740740740741,
+        "ham_recall": 0.9896755162241888,
+        "ham_f1": 0.991869918699187,
+        "macro_f1": 0.9682967683948196,
+        "confusion_matrix": [
+          [
+            671,
+            7
+          ],
+          [
+            4,
+            94
+          ]
+        ],
+        "n_messages": 776
+      },
+      "nb_recall_at_99_precision": null,
+      "softmax_best_epoch": 27,
+      "softmax_dev": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9887640449438202,
+        "spam_recall": 0.8979591836734694,
+        "spam_f1": 0.9411764705882354,
+        "ham_precision": 0.9854439592430859,
+        "ham_recall": 0.9985250737463127,
+        "ham_f1": 0.991941391941392,
+        "macro_f1": 0.9665589312648137,
+        "confusion_matrix": [
+          [
+            677,
+            1
+          ],
+          [
+            10,
+            88
+          ]
+        ],
+        "n_messages": 776
+      },
+      "softmax_recall_at_99_precision": 0.7040816326530612
+    },
+    {
+      "pipeline": "+ stemming",
+      "stop_words": false,
+      "stemming": true,
+      "vocab_size": 2738,
+      "dev_oov_rate": 0.08912551354070596,
+      "nb_alpha": 0.5,
+      "nb_dev": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9393939393939394,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9441624365482234,
+        "ham_precision": 0.9926144756277696,
+        "ham_recall": 0.9911504424778761,
+        "ham_f1": 0.9918819188191883,
+        "macro_f1": 0.9680221776837059,
+        "confusion_matrix": [
+          [
+            672,
+            6
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      },
+      "nb_recall_at_99_precision": null,
+      "softmax_best_epoch": 22,
+      "softmax_dev": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.9891304347826086,
+        "spam_recall": 0.9285714285714286,
+        "spam_f1": 0.9578947368421052,
+        "ham_precision": 0.9897660818713451,
+        "ham_recall": 0.9985250737463127,
+        "ham_f1": 0.9941262848751836,
+        "macro_f1": 0.9760105108586444,
+        "confusion_matrix": [
+          [
+            677,
+            1
+          ],
+          [
+            7,
+            91
+          ]
+        ],
+        "n_messages": 776
+      },
+      "softmax_recall_at_99_precision": 0.7755102040816326
+    },
+    {
+      "pipeline": "+ stop words + stemming",
+      "stop_words": true,
+      "stemming": true,
+      "vocab_size": 2655,
+      "dev_oov_rate": 0.13908151249509354,
+      "nb_alpha": 0.5,
+      "nb_dev": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9306930693069307,
+        "spam_recall": 0.9591836734693877,
+        "spam_f1": 0.9447236180904524,
+        "ham_precision": 0.9940740740740741,
+        "ham_recall": 0.9896755162241888,
+        "ham_f1": 0.991869918699187,
+        "macro_f1": 0.9682967683948196,
+        "confusion_matrix": [
+          [
+            671,
+            7
+          ],
+          [
+            4,
+            94
+          ]
+        ],
+        "n_messages": 776
+      },
+      "nb_recall_at_99_precision": null,
+      "softmax_best_epoch": 21,
+      "softmax_dev": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9393939393939394,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9441624365482234,
+        "ham_precision": 0.9926144756277696,
+        "ham_recall": 0.9911504424778761,
+        "ham_f1": 0.9918819188191883,
+        "macro_f1": 0.9680221776837059,
+        "confusion_matrix": [
+          [
+            672,
+            6
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      },
+      "softmax_recall_at_99_precision": 0.7040816326530612
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+index,type,true_label,score_spam,n_tokens,n_oov_tokens,text
+253,false_negative,spam,0.000001,18,4,"Do you realize that in about 40 years, we'll have thousands of old ladies running around with tattoos?"
+280,false_negative,spam,0.000025,15,0,Sorry I missed your call let's talk when you have the time. I'm on 07090201529
+141,false_negative,spam,0.000233,20,1,Would you like to see my XXX pics they are so hot they were nearly banned in the uk!
+214,false_negative,spam,0.003948,28,6,CALL 09090900040 & LISTEN TO EXTREME DIRTY LIVE CHAT GOING ON IN THE OFFICE RIGHT NOW TOTAL PRIVACY NO ONE KNOWS YOUR [sic] LISTENING 60P MIN 24/7MP 0870753331018+
+44,false_negative,spam,0.466525,2,1,ringtoneking 84484

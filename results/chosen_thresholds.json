@@ -1,0 +1,16 @@
+{
+  "naive_bayes": {
+    "best_f1_threshold": 0.99,
+    "precision_target_reached_on_dev": true,
+    "precision_target_threshold": 0.97,
+    "deployed_threshold": 0.97,
+    "deployed_rule": "99% precision on dev"
+  },
+  "softmax": {
+    "best_f1_threshold": 0.39,
+    "precision_target_reached_on_dev": true,
+    "precision_target_threshold": 0.89,
+    "deployed_threshold": 0.89,
+    "deployed_rule": "99% precision on dev"
+  }
+}

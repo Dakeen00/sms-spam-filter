@@ -1,0 +1,110 @@
+----------------------------------------------------------------------
+Message : URGENT! You have won a 1000 cash prize. Call 09061234567 now to claim. T&C apply
+Tokens  : ['urgent', '!', 'you', 'have', 'won', 'a', 'NUM', 'cash', 'prize', 'call', 'NUM', 'now', 'to', 'claim', 't', 'c', 'apply']
+Unknown : none  (ignored by both models)
+Naive Bayes: P(spam) = 1.0000  threshold 0.97  ->  SPAM
+Softmax    : P(spam) = 0.9967  threshold 0.89  ->  SPAM
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      claim           x1  +7.910
+      prize           x1  +7.600
+      won             x1  +7.362
+      apply           x1  +4.088
+      urgent          x1  +3.928
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      NUM                 +1.892
+      call                +0.900
+      claim               +0.740
+      won                 +0.708
+      !                   +0.551
+  (a negative number means the word actually pushed towards ham)
+----------------------------------------------------------------------
+Message : FREE entry to win a new phone! Text WIN to 85023 now, only 150p per msg
+Tokens  : ['free', 'entry', 'to', 'win', 'a', 'new', 'phone', '!', 'text', 'win', 'to', 'NUM', 'now', 'only', '150p', 'per', 'msg']
+Unknown : none  (ignored by both models)
+Naive Bayes: P(spam) = 1.0000  threshold 0.97  ->  SPAM
+Softmax    : P(spam) = 0.9959  threshold 0.89  ->  SPAM
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      150p            x1  +7.338
+      win             x2  +6.924
+      entry           x1  +6.361
+      per             x1  +2.683
+      free            x1  +2.675
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      text                +1.059
+      win                 +0.990
+      150p                +0.963
+      free                +0.929
+      NUM                 +0.835
+  (a negative number means the word actually pushed towards ham)
+----------------------------------------------------------------------
+Message : Hey, are we still meeting for lunch tomorrow at 1?
+Tokens  : ['hey', 'are', 'we', 'still', 'meeting', 'for', 'lunch', 'tomorrow', 'at', 'NUM']
+Unknown : none  (ignored by both models)
+Naive Bayes: P(spam) = 0.0000  threshold 0.97  ->  ham
+Softmax    : P(spam) = 0.0324  threshold 0.89  ->  ham
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      NUM             x1  +1.800
+      for             x1  +0.448
+      are             x1  -0.325
+      we              x1  -0.471
+      tomorrow        x1  -0.893
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      NUM                 +1.190
+      for                 +0.658
+      are                 +0.076
+      we                  -0.170
+      tomorrow            -0.197
+  (a negative number means the word actually pushed towards ham)
+----------------------------------------------------------------------
+Message : Sorry I missed your call, I'm driving. Will call you back tonight
+Tokens  : ['sorry', 'i', 'missed', 'your', 'call', "i'm", 'driving', 'will', 'call', 'you', 'back', 'tonight']
+Unknown : none  (ignored by both models)
+Naive Bayes: P(spam) = 0.0000  threshold 0.97  ->  ham
+Softmax    : P(spam) = 0.1572  threshold 0.89  ->  ham
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      call            x2  +3.522
+      your            x1  +0.799
+      driving         x1  -0.006
+      back            x1  -0.539
+      you             x1  -0.600
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      call                +1.992
+      your                +0.732
+      driving             +0.310
+      back                +0.100
+      missed              +0.037
+  (a negative number means the word actually pushed towards ham)
+----------------------------------------------------------------------
+Message : Your order from the bookshop has shipped and will arrive on Tuesday
+Tokens  : ['your', 'order', 'from', 'the', 'bookshop', 'has', 'shipped', 'and', 'will', 'arrive', 'on', 'tuesday']
+Unknown : ['bookshop', 'shipped']  (ignored by both models)
+Naive Bayes: P(spam) = 0.6984  threshold 0.97  ->  ham
+Softmax    : P(spam) = 0.2796  threshold 0.89  ->  ham
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      order           x1  +2.810
+      arrive          x1  +2.659
+      from            x1  +0.947
+      your            x1  +0.799
+      has             x1  +0.303
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      your                +0.752
+      order               +0.709
+      from                +0.577
+      on                  +0.248
+      arrive              +0.153
+  (a negative number means the word actually pushed towards ham)
+----------------------------------------------------------------------
+Message : C0ngr4tul4t10n5! U h4v3 w0n 4 fr33 pr1z3, c4ll n0w
+Tokens  : ['c0ngr4tul4t10n5', '!', 'u', 'h4v3', 'w0n', 'NUM', 'fr33', 'pr1z3', 'c4ll', 'n0w']
+Unknown : ['c0ngr4tul4t10n5', 'h4v3', 'w0n', 'fr33', 'pr1z3', 'c4ll', 'n0w']  (ignored by both models)
+Naive Bayes: P(spam) = 0.4805  threshold 0.97  ->  ham
+Softmax    : P(spam) = 0.8020  threshold 0.89  ->  ham
+  Naive Bayes, words pushing towards spam (count, log-ratio contribution):
+      NUM             x1  +1.800
+      !               x1  +0.706
+      u               x1  -0.650
+  Softmax, words pushing towards spam (tf-idf * weight difference):
+      NUM                 +3.583
+      !                   +2.088
+      u                   -0.847
+  (a negative number means the word actually pushed towards ham)

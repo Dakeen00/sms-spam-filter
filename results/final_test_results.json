@@ -1,0 +1,211 @@
+{
+  "split": "test",
+  "n_messages": 775,
+  "evaluated_at": "2026-11-29T14:45:36",
+  "chosen_thresholds_from_dev": {
+    "naive_bayes": {
+      "best_f1_threshold": 0.99,
+      "precision_target_reached_on_dev": true,
+      "precision_target_threshold": 0.97,
+      "deployed_threshold": 0.97,
+      "deployed_rule": "99% precision on dev"
+    },
+    "softmax": {
+      "best_f1_threshold": 0.39,
+      "precision_target_reached_on_dev": true,
+      "precision_target_threshold": 0.89,
+      "deployed_threshold": 0.89,
+      "deployed_rule": "99% precision on dev"
+    }
+  },
+  "rows": [
+    {
+      "run": "E1",
+      "model": "always ham",
+      "threshold": "-",
+      "metrics": {
+        "accuracy": 0.8735483870967742,
+        "spam_precision": 0.0,
+        "spam_recall": 0.0,
+        "spam_f1": 0.0,
+        "ham_precision": 0.8735483870967742,
+        "ham_recall": 1.0,
+        "ham_f1": 0.9325068870523416,
+        "macro_f1": 0.4662534435261708,
+        "confusion_matrix": [
+          [
+            677,
+            0
+          ],
+          [
+            98,
+            0
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E2",
+      "model": "Naive Bayes (BoW)",
+      "threshold": "0.50 (default)",
+      "threshold_value": 0.5,
+      "metrics": {
+        "accuracy": 0.9883870967741936,
+        "spam_precision": 0.9494949494949495,
+        "spam_recall": 0.9591836734693877,
+        "spam_f1": 0.9543147208121828,
+        "ham_precision": 0.9940828402366864,
+        "ham_recall": 0.9926144756277696,
+        "ham_f1": 0.9933481152993349,
+        "macro_f1": 0.9738314180557588,
+        "confusion_matrix": [
+          [
+            672,
+            5
+          ],
+          [
+            4,
+            94
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E2",
+      "model": "Naive Bayes (BoW)",
+      "threshold": "0.99 (best F1 on dev)",
+      "threshold_value": 0.99,
+      "metrics": {
+        "accuracy": 0.9883870967741936,
+        "spam_precision": 0.989010989010989,
+        "spam_recall": 0.9183673469387755,
+        "spam_f1": 0.9523809523809524,
+        "ham_precision": 0.9883040935672515,
+        "ham_recall": 0.9985228951255539,
+        "ham_f1": 0.9933872152828803,
+        "macro_f1": 0.9728840838319164,
+        "confusion_matrix": [
+          [
+            676,
+            1
+          ],
+          [
+            8,
+            90
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E2",
+      "model": "Naive Bayes (BoW)",
+      "threshold": "0.97 (99% precision on dev)",
+      "threshold_value": 0.97,
+      "metrics": {
+        "accuracy": 0.9883870967741936,
+        "spam_precision": 0.989010989010989,
+        "spam_recall": 0.9183673469387755,
+        "spam_f1": 0.9523809523809524,
+        "ham_precision": 0.9883040935672515,
+        "ham_recall": 0.9985228951255539,
+        "ham_f1": 0.9933872152828803,
+        "macro_f1": 0.9728840838319164,
+        "confusion_matrix": [
+          [
+            676,
+            1
+          ],
+          [
+            8,
+            90
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E3",
+      "model": "Softmax (TF-IDF)",
+      "threshold": "0.50 (default)",
+      "threshold_value": 0.5,
+      "metrics": {
+        "accuracy": 0.9870967741935484,
+        "spam_precision": 0.9489795918367347,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9489795918367347,
+        "ham_precision": 0.9926144756277696,
+        "ham_recall": 0.9926144756277696,
+        "ham_f1": 0.9926144756277696,
+        "macro_f1": 0.9707970337322522,
+        "confusion_matrix": [
+          [
+            672,
+            5
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E3",
+      "model": "Softmax (TF-IDF)",
+      "threshold": "0.39 (best F1 on dev)",
+      "threshold_value": 0.39,
+      "metrics": {
+        "accuracy": 0.983225806451613,
+        "spam_precision": 0.9207920792079208,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.934673366834171,
+        "ham_precision": 0.9925816023738873,
+        "ham_recall": 0.9881831610044313,
+        "ham_f1": 0.9903774981495189,
+        "macro_f1": 0.962525432491845,
+        "confusion_matrix": [
+          [
+            669,
+            8
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 775
+      }
+    },
+    {
+      "run": "E3",
+      "model": "Softmax (TF-IDF)",
+      "threshold": "0.89 (99% precision on dev)",
+      "threshold_value": 0.89,
+      "metrics": {
+        "accuracy": 0.9703225806451613,
+        "spam_precision": 0.987012987012987,
+        "spam_recall": 0.7755102040816326,
+        "spam_f1": 0.8685714285714285,
+        "ham_precision": 0.9684813753581661,
+        "ham_recall": 0.9985228951255539,
+        "ham_f1": 0.9832727272727273,
+        "macro_f1": 0.9259220779220779,
+        "confusion_matrix": [
+          [
+            676,
+            1
+          ],
+          [
+            22,
+            76
+          ]
+        ],
+        "n_messages": 775
+      }
+    }
+  ]
+}

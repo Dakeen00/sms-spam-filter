@@ -1,0 +1,46 @@
+{
+  "raw_file": "SMSSpamCollection",
+  "encoding": "utf-8",
+  "before_dedup": {
+    "messages": 5574,
+    "spam": 747,
+    "spam_share": 0.134
+  },
+  "dedup": {
+    "rows_before": 5574,
+    "rows_after": 5171,
+    "duplicates_removed": 403,
+    "texts_with_conflicting_labels": 0
+  },
+  "after_dedup": {
+    "messages": 5171,
+    "spam": 653,
+    "spam_share": 0.1263
+  },
+  "seed": 42,
+  "ratios": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "splits": {
+    "train": {
+      "messages": 3620,
+      "spam": 457,
+      "ham": 3163,
+      "spam_share": 0.1262
+    },
+    "dev": {
+      "messages": 776,
+      "spam": 98,
+      "ham": 678,
+      "spam_share": 0.1263
+    },
+    "test": {
+      "messages": 775,
+      "spam": 98,
+      "ham": 677,
+      "spam_share": 0.1265
+    }
+  }
+}

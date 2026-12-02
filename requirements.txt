@@ -1,0 +1,9 @@
+# Needed to run the project and the tests
+numpy>=1.24
+pytest>=7.0
+# Needed for the plots (threshold curve, confusion matrices, learning curve)
+matplotlib>=3.7
+# Only for the cross-check tests (it is NOT used by the models)
+scikit-learn>=1.2
+# Optional: only for one test that compares our softmax gradient with PyTorch autograd
+# torch>=2.0

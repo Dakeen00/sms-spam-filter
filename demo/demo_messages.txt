@@ -1,0 +1,8 @@
+# Six messages we wrote ourselves for the live demo. They are NOT from the dataset.
+# 2 obvious spam, 2 normal ham, 1 promotional ham, 1 disguised spam.
+URGENT! You have won a 1000 cash prize. Call 09061234567 now to claim. T&C apply
+FREE entry to win a new phone! Text WIN to 85023 now, only 150p per msg
+Hey, are we still meeting for lunch tomorrow at 1?
+Sorry I missed your call, I'm driving. Will call you back tonight
+Your order from the bookshop has shipped and will arrive on Tuesday
+C0ngr4tul4t10n5! U h4v3 w0n 4 fr33 pr1z3, c4ll n0w

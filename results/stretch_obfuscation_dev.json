@@ -1,0 +1,35 @@
+{
+  "n_spam_messages": 98,
+  "examples": [
+    {
+      "original": "Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's",
+      "disguised": "Fr33 3ntry 1n 2 4 wkly c0mp t0 w1n F4 Cup f1n4l tkt5 215t M4y 2005. T3xt F4 t0 87121 t0 r3c31v3 3ntry qu35t10n(5td txt r4t3)T&C'5 4pply 084528100750v3r18'5"
+    },
+    {
+      "original": "URGENT! Your Mobile No was awarded a £2,000 Bonus Caller Prize on 1/08/03! This is our 2nd attempt to contact YOU! Call 0871-4719-523 BOX95QU BT National Rate",
+      "disguised": "URG3NT! Y0ur M0b1l3 N0 w45 4w4rd3d 4 £2,000 B0nu5 C4ll3r Pr1z3 0n 1/08/03! Th15 15 0ur 2nd 4tt3mpt t0 c0nt4ct Y0U! C4ll 0871-4719-523 B0X95QU BT N4t10n4l R4t3"
+    },
+    {
+      "original": "Congrats! Nokia 3650 video camera phone is your Call 09066382422 Calls cost 150ppm Ave call 3mins vary from mobiles 16+ Close 300603 post BCM4284 Ldn WC1N3XX",
+      "disguised": "C0ngr4t5! N0k14 3650 v1d30 c4m3r4 ph0n3 15 y0ur C4ll 09066382422 C4ll5 c05t 150ppm 4v3 c4ll 3m1n5 v4ry fr0m m0b1l35 16+ Cl053 300603 p05t BCM4284 Ldn WC1N3XX"
+    },
+    {
+      "original": "1st wk FREE! Gr8 tones str8 2 u each wk. Txt NOKIA ON to 8007 for Classic Nokia tones or HIT ON to 8007 for Polys. Nokia/150p Poly/200p 16+",
+      "disguised": "15t wk FR33! Gr8 t0n35 5tr8 2 u 34ch wk. Txt N0K14 0N t0 8007 f0r Cl4551c N0k14 t0n35 0r H1T 0N t0 8007 f0r P0ly5. N0k14/150p P0ly/200p 16+"
+    },
+    {
+      "original": "You have won ?1,000 cash or a ?2,000 prize! To claim, call09050000327. T&C: RSTM, SW7 3SS. 150ppm",
+      "disguised": "Y0u h4v3 w0n ?1,000 c45h 0r 4 ?2,000 pr1z3! T0 cl41m, c4ll09050000327. T&C: R5TM, 5W7 355. 150ppm"
+    }
+  ],
+  "naive_bayes": {
+    "threshold": 0.97,
+    "recall_original": 0.9489795918367347,
+    "recall_disguised": 0.7653061224489796
+  },
+  "softmax": {
+    "threshold": 0.89,
+    "recall_original": 0.7551020408163265,
+    "recall_disguised": 0.8571428571428571
+  }
+}

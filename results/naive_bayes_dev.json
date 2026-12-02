@@ -1,0 +1,101 @@
+{
+  "model": "multinomial_naive_bayes",
+  "split": "dev",
+  "vocab_size": 3019,
+  "tried": [
+    {
+      "alpha": 0.1,
+      "dev_metrics": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.96875,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9587628865979382,
+        "ham_precision": 0.9926470588235294,
+        "ham_recall": 0.995575221238938,
+        "ham_f1": 0.9941089837997055,
+        "macro_f1": 0.9764359351988219,
+        "confusion_matrix": [
+          [
+            675,
+            3
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "alpha": 0.5,
+      "dev_metrics": {
+        "accuracy": 0.9858247422680413,
+        "spam_precision": 0.9393939393939394,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9441624365482234,
+        "ham_precision": 0.9926144756277696,
+        "ham_recall": 0.9911504424778761,
+        "ham_f1": 0.9918819188191883,
+        "macro_f1": 0.9680221776837059,
+        "confusion_matrix": [
+          [
+            672,
+            6
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "alpha": 1.0,
+      "dev_metrics": {
+        "accuracy": 0.9884020618556701,
+        "spam_precision": 0.9494949494949495,
+        "spam_recall": 0.9591836734693877,
+        "spam_f1": 0.9543147208121828,
+        "ham_precision": 0.9940915805022157,
+        "ham_recall": 0.9926253687315634,
+        "ham_f1": 0.9933579335793358,
+        "macro_f1": 0.9738363271957593,
+        "confusion_matrix": [
+          [
+            673,
+            5
+          ],
+          [
+            4,
+            94
+          ]
+        ],
+        "n_messages": 776
+      }
+    }
+  ],
+  "chosen_alpha": 0.1,
+  "chosen_dev_metrics": {
+    "accuracy": 0.9896907216494846,
+    "spam_precision": 0.96875,
+    "spam_recall": 0.9489795918367347,
+    "spam_f1": 0.9587628865979382,
+    "ham_precision": 0.9926470588235294,
+    "ham_recall": 0.995575221238938,
+    "ham_f1": 0.9941089837997055,
+    "macro_f1": 0.9764359351988219,
+    "confusion_matrix": [
+      [
+        675,
+        3
+      ],
+      [
+        5,
+        93
+      ]
+    ],
+    "n_messages": 776
+  }
+}

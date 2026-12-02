@@ -1,0 +1,477 @@
+{
+  "model": "softmax_tfidf",
+  "split": "dev",
+  "batch_size": 32,
+  "max_epochs": 100,
+  "patience": 10,
+  "runs": [
+    {
+      "learning_rate": 0.5,
+      "weight_decay": 0.0,
+      "best_epoch": 24,
+      "epochs_run": 34,
+      "dev_loss_at_best_epoch": 0.07479280596489864,
+      "dev_metrics": {
+        "accuracy": 0.9806701030927835,
+        "spam_precision": 0.9770114942528736,
+        "spam_recall": 0.8673469387755102,
+        "spam_f1": 0.9189189189189189,
+        "ham_precision": 0.9811320754716981,
+        "ham_recall": 0.9970501474926253,
+        "ham_f1": 0.9890270665691295,
+        "macro_f1": 0.9539729927440241,
+        "confusion_matrix": [
+          [
+            676,
+            2
+          ],
+          [
+            13,
+            85
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 0.5,
+      "weight_decay": 0.0001,
+      "best_epoch": 22,
+      "epochs_run": 32,
+      "dev_loss_at_best_epoch": 0.09149993915539731,
+      "dev_metrics": {
+        "accuracy": 0.9806701030927835,
+        "spam_precision": 0.9770114942528736,
+        "spam_recall": 0.8673469387755102,
+        "spam_f1": 0.9189189189189189,
+        "ham_precision": 0.9811320754716981,
+        "ham_recall": 0.9970501474926253,
+        "ham_f1": 0.9890270665691295,
+        "macro_f1": 0.9539729927440241,
+        "confusion_matrix": [
+          [
+            676,
+            2
+          ],
+          [
+            13,
+            85
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 0.5,
+      "weight_decay": 0.001,
+      "best_epoch": 21,
+      "epochs_run": 31,
+      "dev_loss_at_best_epoch": 0.16511353731192402,
+      "dev_metrics": {
+        "accuracy": 0.9755154639175257,
+        "spam_precision": 0.9759036144578314,
+        "spam_recall": 0.826530612244898,
+        "spam_f1": 0.8950276243093923,
+        "ham_precision": 0.9754689754689755,
+        "ham_recall": 0.9970501474926253,
+        "ham_f1": 0.9861415025528811,
+        "macro_f1": 0.9405845634311367,
+        "confusion_matrix": [
+          [
+            676,
+            2
+          ],
+          [
+            17,
+            81
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 1.0,
+      "weight_decay": 0.0,
+      "best_epoch": 37,
+      "epochs_run": 47,
+      "dev_loss_at_best_epoch": 0.04911864257609804,
+      "dev_metrics": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.9891304347826086,
+        "spam_recall": 0.9285714285714286,
+        "spam_f1": 0.9578947368421052,
+        "ham_precision": 0.9897660818713451,
+        "ham_recall": 0.9985250737463127,
+        "ham_f1": 0.9941262848751836,
+        "macro_f1": 0.9760105108586444,
+        "confusion_matrix": [
+          [
+            677,
+            1
+          ],
+          [
+            7,
+            91
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 1.0,
+      "weight_decay": 0.0001,
+      "best_epoch": 41,
+      "epochs_run": 51,
+      "dev_loss_at_best_epoch": 0.07815456332102043,
+      "dev_metrics": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.9891304347826086,
+        "spam_recall": 0.9285714285714286,
+        "spam_f1": 0.9578947368421052,
+        "ham_precision": 0.9897660818713451,
+        "ham_recall": 0.9985250737463127,
+        "ham_f1": 0.9941262848751836,
+        "macro_f1": 0.9760105108586444,
+        "confusion_matrix": [
+          [
+            677,
+            1
+          ],
+          [
+            7,
+            91
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 1.0,
+      "weight_decay": 0.001,
+      "best_epoch": 16,
+      "epochs_run": 26,
+      "dev_loss_at_best_epoch": 0.16663415309227048,
+      "dev_metrics": {
+        "accuracy": 0.979381443298969,
+        "spam_precision": 0.9767441860465116,
+        "spam_recall": 0.8571428571428571,
+        "spam_f1": 0.9130434782608695,
+        "ham_precision": 0.9797101449275363,
+        "ham_recall": 0.9970501474926253,
+        "ham_f1": 0.9883040935672516,
+        "macro_f1": 0.9506737859140606,
+        "confusion_matrix": [
+          [
+            676,
+            2
+          ],
+          [
+            14,
+            84
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 2.0,
+      "weight_decay": 0.0,
+      "best_epoch": 23,
+      "epochs_run": 33,
+      "dev_loss_at_best_epoch": 0.0459793529327642,
+      "dev_metrics": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.9787234042553191,
+        "spam_recall": 0.9387755102040817,
+        "spam_f1": 0.9583333333333333,
+        "ham_precision": 0.9912023460410557,
+        "ham_recall": 0.9970501474926253,
+        "ham_f1": 0.9941176470588234,
+        "macro_f1": 0.9762254901960783,
+        "confusion_matrix": [
+          [
+            676,
+            2
+          ],
+          [
+            6,
+            92
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 2.0,
+      "weight_decay": 0.0001,
+      "best_epoch": 21,
+      "epochs_run": 31,
+      "dev_loss_at_best_epoch": 0.0862219095258232,
+      "dev_metrics": {
+        "accuracy": 0.9896907216494846,
+        "spam_precision": 0.96875,
+        "spam_recall": 0.9489795918367347,
+        "spam_f1": 0.9587628865979382,
+        "ham_precision": 0.9926470588235294,
+        "ham_recall": 0.995575221238938,
+        "ham_f1": 0.9941089837997055,
+        "macro_f1": 0.9764359351988219,
+        "confusion_matrix": [
+          [
+            675,
+            3
+          ],
+          [
+            5,
+            93
+          ]
+        ],
+        "n_messages": 776
+      }
+    },
+    {
+      "learning_rate": 2.0,
+      "weight_decay": 0.001,
+      "best_epoch": 21,
+      "epochs_run": 31,
+      "dev_loss_at_best_epoch": 0.18904818301760157,
+      "dev_metrics": {
+        "accuracy": 0.979381443298969,
+        "spam_precision": 0.9361702127659575,
+        "spam_recall": 0.8979591836734694,
+        "spam_f1": 0.9166666666666666,
+        "ham_precision": 0.9853372434017595,
+        "ham_recall": 0.9911504424778761,
+        "ham_f1": 0.9882352941176471,
+        "macro_f1": 0.9524509803921568,
+        "confusion_matrix": [
+          [
+            672,
+            6
+          ],
+          [
+            10,
+            88
+          ]
+        ],
+        "n_messages": 776
+      }
+    }
+  ],
+  "chosen": {
+    "learning_rate": 2.0,
+    "weight_decay": 0.0001,
+    "best_epoch": 21,
+    "epochs_run": 31,
+    "dev_loss_at_best_epoch": 0.0862219095258232,
+    "dev_metrics": {
+      "accuracy": 0.9896907216494846,
+      "spam_precision": 0.96875,
+      "spam_recall": 0.9489795918367347,
+      "spam_f1": 0.9587628865979382,
+      "ham_precision": 0.9926470588235294,
+      "ham_recall": 0.995575221238938,
+      "ham_f1": 0.9941089837997055,
+      "macro_f1": 0.9764359351988219,
+      "confusion_matrix": [
+        [
+          675,
+          3
+        ],
+        [
+          5,
+          93
+        ]
+      ],
+      "n_messages": 776
+    }
+  },
+  "chosen_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.21428380315468554,
+      "dev_loss": 0.2070283778642078,
+      "dev_spam_f1": 0.8691099476439791
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.13846520360729364,
+      "dev_loss": 0.12638445906502427,
+      "dev_spam_f1": 0.7951807228915663
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1175709540170755,
+      "dev_loss": 0.10789812570549212,
+      "dev_spam_f1": 0.8700564971751412
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.10688293778421419,
+      "dev_loss": 0.09939009439237304,
+      "dev_spam_f1": 0.9032258064516128
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.11849772446570157,
+      "dev_loss": 0.11486908150190392,
+      "dev_spam_f1": 0.9246231155778896
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.09452324915744437,
+      "dev_loss": 0.08966041535703208,
+      "dev_spam_f1": 0.9139784946236559
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.09335917762387141,
+      "dev_loss": 0.09019856956715978,
+      "dev_spam_f1": 0.9263157894736843
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.08749072844829571,
+      "dev_loss": 0.08454445535498949,
+      "dev_spam_f1": 0.9189189189189189
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.08486615587082466,
+      "dev_loss": 0.08255135198225937,
+      "dev_spam_f1": 0.9189189189189189
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0856745288651276,
+      "dev_loss": 0.08484750536685753,
+      "dev_spam_f1": 0.9424083769633509
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.08160482001589722,
+      "dev_loss": 0.0811172585552413,
+      "dev_spam_f1": 0.9417989417989417
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0808524908509627,
+      "dev_loss": 0.08113006456407566,
+      "dev_spam_f1": 0.9479166666666666
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.07869202613297287,
+      "dev_loss": 0.07936853227874208,
+      "dev_spam_f1": 0.9417989417989417
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.08164721580286387,
+      "dev_loss": 0.08225094958701415,
+      "dev_spam_f1": 0.9180327868852458
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0768171245215432,
+      "dev_loss": 0.07862460806533875,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.07658039133241634,
+      "dev_loss": 0.07894892298930083,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0775332122687649,
+      "dev_loss": 0.07994467090844606,
+      "dev_spam_f1": 0.9239130434782609
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.07476976057104871,
+      "dev_loss": 0.07790858774581136,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.0753162567989358,
+      "dev_loss": 0.07873615919793751,
+      "dev_spam_f1": 0.9297297297297297
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.07389632091382667,
+      "dev_loss": 0.07790903183465521,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.08161142674327972,
+      "dev_loss": 0.0862219095258232,
+      "dev_spam_f1": 0.9587628865979382
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.0731888574176227,
+      "dev_loss": 0.07796826631004997,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.07388113946921682,
+      "dev_loss": 0.07900696515604264,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.07303955125879098,
+      "dev_loss": 0.07844003311366515,
+      "dev_spam_f1": 0.9578947368421052
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.07269290482910123,
+      "dev_loss": 0.07841058061213581,
+      "dev_spam_f1": 0.9578947368421052
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.07409120980002681,
+      "dev_loss": 0.08016773514756112,
+      "dev_spam_f1": 0.9239130434782609
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.07184634261634892,
+      "dev_loss": 0.07816089892517648,
+      "dev_spam_f1": 0.9528795811518325
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.07199562540954346,
+      "dev_loss": 0.07866320431885102,
+      "dev_spam_f1": 0.9578947368421052
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.07148960448671368,
+      "dev_loss": 0.07831820585100972,
+      "dev_spam_f1": 0.9578947368421052
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.0713796553877528,
+      "dev_loss": 0.07847589380836532,
+      "dev_spam_f1": 0.9578947368421052
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.07121080531782972,
+      "dev_loss": 0.0785343189059744,
+      "dev_spam_f1": 0.9578947368421052
+    }
+  ]
+}

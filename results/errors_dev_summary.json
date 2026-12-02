@@ -1,0 +1,12 @@
+{
+  "naive_bayes": {
+    "threshold": 0.97,
+    "false_positives": 0,
+    "false_negatives": 5
+  },
+  "softmax": {
+    "threshold": 0.89,
+    "false_positives": 0,
+    "false_negatives": 24
+  }
+}
